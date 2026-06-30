@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "home": "Home",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Rayan Selmi",
+    "bio": "Je crée des interfaces soignées avec une vision full-stack. Passionné par l'expérience utilisateur sur mobile et web.",
+    "myStats": "Stats"
+  },
+  "experience": {
+    "title": "Experience",
+    "description": "Des <highlight>enterprise companies</highlight> à la <highlight>co-fondation de startups</highlight>, j'ai dirigé des équipes en tant que <highlight>CEO</highlight> et construit des produits en tant que <highlight>fullstack developer</highlight>, principalement axé sur le <highlight>mobile et web</highlight>.",
+    "current": "Current",
+    "companies": {
+      "stamply": {
+        "name": "Stamply",
+        "role": "Founder"
+      },
+      "dealseek": {
+        "name": "DealSeek",
+        "role": "Software Engineer"
+      },
+      "expobase": {
+        "name": "Expobase",
+        "role": "CEO"
+      },
+      "freelancing": {
+        "name": "Freelancing",
+        "role": "Fullstack Developer"
+      },
+      "supastats": {
+        "name": "Supastats",
+        "role": "CEO"
+      },
+      "isg": {
+        "name": "ISG",
+        "role": "AI Agent Teacher"
+      },
+      "hannera": {
+        "name": "Hannera",
+        "role": "Co-founder"
+      },
+      "cegid": {
+        "name": "Cegid",
+        "role": "Fullstack Developer"
+      }
+    }
+  },
+  "websites": {
+    "title": "Websites",
+    "description": "Des <highlight>AI-powered boilerplates</highlight> aux <highlight>digital agencies</highlight>, voici les produits et plateformes que j'ai lancés :",
+    "sites": {
+      "tanplate": {
+        "name": "Tanplate",
+        "description": "TanStack AI boilerplate for building modern chat applications with multi-model support and streaming"
+      },
+      "expobase": {
+        "name": "Expobase",
+        "description": "React Native boilerplate with authentication, database, and deployment infrastructure built-in"
+      },
+      "hannera": {
+        "name": "Hannera",
+        "description": "Web development agency specializing in creating exceptional digital experiences"
+      },
+      "yoummy": {
+        "name": "Yoummy",
+        "description": "Recipe app for discovering and sharing culinary creations"
+      }
+    }
+  },
+  "projects": {
+    "title": "Code",
+    "description": "Tous mes repos <highlight>open source</highlight> :",
+    "items": {
+      "tanstackAiDemo": {
+        "title": "TanStack AI Demo",
+        "description": "A modern AI chat template built with TanStack Start, featuring multi-model support, real-time streaming, and a clean, responsive UI."
+      },
+      "pullRefresh": {
+        "title": "Pull-to-Refresh Component",
+        "description": "A React Native circular progress loader component with built-in haptic feedback for pull-to-refresh interactions."
+      },
+      "playground": {
+        "title": "React Native Playground",
+        "description": "An interactive showcase for demonstrating and testing custom React Native components that can be reused in other projects."
+      },
+      "autoResizing": {
+        "title": "AutoResizingInput Component",
+        "description": "A component that provides an auto-resizing text input with animated expansion, similar to modern messaging apps."
+      },
+      "bottomMenu": {
+        "title": "BottomMenuExpandable Component",
+        "description": "A modern floating bottom menu with smooth animations, haptic feedback, blur overlay, and theme support."
+      },
+      "curvedScrollbar": {
+        "title": "CurvedScrollBar Component",
+        "description": "A curved scrollbar that elegantly follows screen edges with smooth animations and customizable appearance."
+      }
+    }
+  },
+  "interests": {
+    "title": "Interests"
+  },
+  "services": {
+    "title": "Services",
+    "stat": "20+ projets livrés",
+    "priceFrom": "À partir de",
+    "description": "J'accompagne founders et équipes pour transformer leurs idées en <highlight>produits prêts pour la prod</highlight>. Choisis le format adapté à ton stade.",
+    "tiers": {
+      "project": {
+        "label": "Scope fixe",
+        "name": "Projet",
+        "description": "Pour les founders avec une idée claire prête à être lancée.",
+        "price": "$6,500",
+        "meta": "Lancement en 3 semaines",
+        "cta": "Démarrer un projet"
+      },
+      "retainer": {
+        "label": "Continu",
+        "name": "Régie mensuelle",
+        "description": "Pour les produits qui ont besoin d'une main stable pour construire et itérer.",
+        "price": "$5,000",
+        "priceUnit": "/mois",
+        "meta": "Engagement min. 1 mois",
+        "cta": "Discuter du projet"
+      }
+    }
+  },
+  "footer": {
+    "text": "Built with Next.js, Tailwind CSS and Framer Motion. Code available on GitHub."
+  },
+  "github": {
+    "totalStars": "total stars",
+    "totalForks": "total forks"
+  }
+}
+
